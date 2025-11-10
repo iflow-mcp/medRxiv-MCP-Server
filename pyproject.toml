@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-medRxiv"
+name = "iflow-mcp_mcp-server-medRxiv"
 version = "0.1.0"
 description = "An MCP server for searching and retrieving articles from medRxiv"
 readme = "README.md"
@@ -9,3 +9,13 @@ dependencies = [
     "requests>=2.25.1",
     "beautifulsoup4>=4.9.3",
 ]
+
+[project.scripts]
+medrxiv-mcp-server = "medrxiv_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["medrxiv_server", "medrxiv_web_search"]
